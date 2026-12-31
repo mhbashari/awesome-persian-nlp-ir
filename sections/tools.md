@@ -56,6 +56,7 @@
 - [ParsiAnalyzer](https://github.com/NarimanN2/ParsiAnalyzer) -  Persian Analyzer For Elasticsearch.
 - [ParsiNorm](https://github.com/haraai/ParsiNorm) - Persain Text Pre-Proceesing Tool
 - [Persian Tools](https://github.com/persian-tools/py-persian-tools) - An anthology of a variety of tools for the Persian language in Python
+- [dedup-toolkit](https://github.com/OsamehCode/dedup-toolkit) - Persian/Arabic-aware record deduplication and record linkage toolkit (normalization, fuzzy matching, clustering).
  
 ## Translator
 - [SPL](https://github.com/stanford-oval/SPL) - Semantic Parser Localizer toolkit can be used to translate text between any language pairs for which an NMT model exists. We currently support [Marian](https://github.com/marian-nmt/marian) models and Google Translate. In general, for translations to or from Persian, Google Translate has higher quality.
